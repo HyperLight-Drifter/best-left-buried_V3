@@ -1,0 +1,151 @@
+{
+  "Actor": {
+    "types": ["character", "npc"],
+    "character": {
+      "portrait": "",
+      "attack": "1d6",
+      
+      "brawn": {
+        "base": 0,
+        "bonus": 0
+      },
+      
+      "wit": {
+        "base": 0,
+        "bonus": 0
+      },
+      
+      "will": {
+        "base": 0,
+        "bonus": 0
+      },
+      
+      "affluence": {
+        "base": 10,
+        "bonus": 0
+      },
+      
+      "observation": {
+        "base": 0,
+        "bonus": 0
+      },
+      
+      "vigour": {
+        "current": 10,
+        "max": 10
+      },
+      
+      "grip": {
+        "base": 4
+      },
+      
+      "encumbrance": {
+        "current": 0,
+        "max": 12
+      },
+      
+      "armor": {
+        "base": 7
+      },
+      
+      "xp": 0,
+      "advancement": 0,
+      
+      "race": "",
+      "archetype": ""
+    },
+    
+    "npc": {
+      "description": "",
+      
+      "brawn": {
+        "base": 0
+      },
+      
+      "wit": {
+        "base": 0
+      },
+      
+      "will": {
+        "base": 0
+      },
+      
+      "observation": {
+        "base": 0
+      },
+      
+      "vigour": {
+        "current": 10,
+        "max": 10
+      },
+      
+      "grip": {
+        "base": 4
+      },
+      
+      "armor": {
+        "base": 7
+      }
+    }
+  },
+  
+  "Item": {
+    "types": ["weapon", "armor", "advancement", "consequence", "loot"],
+    
+    "weapon": {
+      "description": "",
+      "weaponType": "hand",
+      "isTwoHanded": false,
+      "inMelee": false,
+      "equipped": false,
+      "slotValue": 1,
+      "customDamageMod": null,
+      "customInitiative": null,
+      "customRange": null,
+      "customAttackStat": null,
+      "note": ""
+    },
+    
+    "armor": {
+      "description": "",
+      "armorType": "basic",
+      "equipped": false,
+      "slotValue": 1
+    },
+    
+    "advancement": {
+      "description": "",
+      "rollFormula": "2d6",
+      "hasUses": false,
+      "uses": {
+        "current": 0,
+        "max": 0
+      },
+      "advancementType": ""
+    },
+    
+    "consequence": {
+      "description": "",
+      "consequenceType": "injury",
+      "active": false,
+      "hasUses": false,
+      "uses": {
+        "current": 0,
+        "max": 0
+      },
+      "typeLabel": ""
+    },
+    
+    "loot": {
+      "description": "",
+      "affluence": 0,
+      "slotValue": 1,
+      "quantity": 1,
+      "hasUses": false,
+      "uses": {
+        "current": 0,
+        "max": 0
+      }
+    }
+  }
+}

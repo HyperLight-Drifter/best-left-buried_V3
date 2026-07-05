@@ -1,0 +1,291 @@
+/* styles/components/tables.css - Table layouts for weapons, armor, loot */
+
+/* ========================================
+   SHARED TABLE STYLES
+   ======================================== */
+
+.best-left-buried .table-section {
+    margin-bottom: var(--spacing-xxl);
+    margin-left: calc(var(--spacing-xl) * -1);
+    margin-right: -25px;
+}
+
+.best-left-buried .table-section h3 {
+    font-size: var(--font-size-large);
+    color: var(--color-text-primary);
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: var(--color-bg-secondary);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    font-weight: var(--font-weight-semibold);
+}
+
+.best-left-buried .table-header {
+    font-weight: var(--font-weight-semibold);
+    font-size: var(--font-size-small);
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    align-items: center;
+    line-height: 1;
+    background: var(--color-bg-tertiary);
+    border-bottom: 2px solid var(--color-border);
+}
+
+.best-left-buried .table-row {
+    align-items: center;
+    border-bottom: 1px solid var(--color-border-light);
+    transition: background-color var(--transition-base);
+    font-size: 0.9em;
+}
+
+.best-left-buried .table-row:last-child {
+    border-bottom: none;
+}
+
+.best-left-buried .table-row:hover {
+    background: var(--color-bg-tertiary);
+}
+
+/* ========================================
+   WEAPONS TABLE
+   ======================================== */
+
+.best-left-buried .weapons-table {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.best-left-buried .weapons-table .table-header {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 110px 60px 80px 80px 80px 50px 90px 30px;
+    gap: var(--spacing-md);
+    padding: var(--spacing-xs) var(--spacing-lg);
+    position: relative;
+    bottom: -2px;
+}
+
+.best-left-buried .weapons-table .table-row {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 110px 60px 80px 80px 80px 50px 90px 30px;
+    gap: var(--spacing-md);
+    padding: 6px var(--spacing-lg);
+}
+
+/* ========================================
+   ARMOR TABLE
+   ======================================== */
+
+.best-left-buried .armor-table {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+.best-left-buried .armor-table .table-header {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 4fr 110px 60px 60px 50px 30px;
+    gap: var(--spacing-md);
+    padding: 6px var(--spacing-lg);
+    min-height: 32px;
+    box-sizing: border-box;
+}
+
+.best-left-buried .armor-table .table-row {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 4fr 110px 60px 60px 50px 30px;
+    gap: var(--spacing-md);
+    padding: 6px var(--spacing-lg);
+    min-height: 32px;
+    box-sizing: border-box;
+}
+
+.best-left-buried .armor-table .table-header > div,
+.best-left-buried .armor-table .table-row > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    line-height: 1;
+}
+
+/* ========================================
+   LOOT TABLE
+   ======================================== */
+
+.best-left-buried .loot-table {
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    overflow: hidden;
+}
+
+/* Table header without uses column */
+.best-left-buried .loot-table .table-header {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 4fr 60px 50px 30px;
+    gap: var(--spacing-md);
+    padding: 6px var(--spacing-lg);
+    min-height: 32px;
+    box-sizing: border-box;
+}
+
+/* Table header WITH uses column */
+.best-left-buried .loot-table .table-header:has(.col-uses) {
+    grid-template-columns: 25px 30px 1fr 4fr 35px 60px 50px 30px;
+}
+
+/* Table row without uses column */
+.best-left-buried .loot-table .table-row {
+    display: grid;
+    grid-template-columns: 25px 30px 1fr 4fr 60px 50px 30px;
+    gap: var(--spacing-md);
+    padding: 6px var(--spacing-lg);
+    min-height: 32px;
+    box-sizing: border-box;
+    align-items: center;
+}
+
+/* Table row WITH uses column */
+.best-left-buried .loot-table .table-row:has(.col-uses) {
+    grid-template-columns: 25px 30px 1fr 4fr 35px 60px 50px 30px;
+}
+
+.best-left-buried .loot-table .table-header > div,
+.best-left-buried .loot-table .table-row > div,
+.best-left-buried .loot-table .table-row > span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    line-height: 1;
+}
+
+.best-left-buried .loot-table .col-name {
+    justify-content: flex-start;
+}
+
+.best-left-buried .loot-table .item-description {
+    justify-content: flex-start;
+}
+
+/* ========================================
+   TABLE COLUMN STYLES
+   ======================================== */
+
+.best-left-buried .col-equip {
+    display: flex;
+    justify-content: center;
+}
+
+.best-left-buried .col-equip input[type="checkbox"] {
+    transform: scale(1.1);
+    margin: 0;
+}
+
+.best-left-buried .col-icon {
+    display: flex;
+    justify-content: center;
+}
+
+.best-left-buried .col-name {
+    text-align: left;
+    justify-self: start;
+    font-weight: var(--font-weight-medium);
+}
+
+.best-left-buried .col-type,
+.best-left-buried .col-range,
+.best-left-buried .col-stat,
+.best-left-buried .col-damage,
+.best-left-buried .col-initiative,
+.best-left-buried .col-armor,
+.best-left-buried .col-slots,
+.best-left-buried .col-value,
+.best-left-buried .col-uses {
+    text-align: center;
+    color: var(--color-text-secondary);
+    font-size: var(--font-size-small);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--input-height-sm);
+}
+
+.best-left-buried .col-actions {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-xs);
+}
+
+.best-left-buried .col-delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 6px;
+    margin-right: 6px;
+    width: var(--button-height-base);
+    height: var(--button-height-base);
+}
+
+.best-left-buried .item-description {
+    text-justify: inter-word;
+    text-align: justify;
+    justify-self: start;
+    font-family: var(--font-family-secondary);
+    font-style: normal;
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    text-transform: none;
+}
+
+/* ========================================
+   LOOT QUANTITY INPUT
+   ======================================== */
+
+.best-left-buried .col-quantity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.best-left-buried .quantity-input {
+    width: 25px !important;
+    max-width: 25px !important;
+    height: 24px;
+    padding: 2px 4px !important;
+    text-align: center;
+    border: 1px solid var(--color-border) !important;
+    background: var(--color-bg-primary) !important;
+    color: var(--color-text-primary) !important;
+    border-radius: var(--radius-sm) !important;
+    font-weight: var(--font-weight-semibold);
+    font-size: 0.85em;
+    box-sizing: border-box;
+}
+
+.best-left-buried .quantity-input:focus {
+    outline: none !important;
+    border-color: var(--color-accent-primary) !important;
+    box-shadow: 0 0 0 2px rgba(74, 144, 226, 0.25) !important;
+}
+
+/* ========================================
+   LOOT USES INPUT (in table)
+   ======================================== */
+
+.best-left-buried .loot-table .col-uses .uses-current {
+    width: 25px !important;
+    max-width: 25px !important;
+    height: 24px;
+    padding: 2px 4px !important;
+    text-align: center;
+    border: 1px solid var(--color-accent-secondary) !important;
+    background: var(--color-bg-primary) !important;
+    color: var(--color-accent-primary) !important;
+    border-radius: var(--radius-sm) !important;
+    font-weight: var(--font-weight-semibold);
+    font-size: 12px;
+    box-sizing: border-box;
+}
